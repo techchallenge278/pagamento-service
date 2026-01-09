@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6BA17CD-E252-4E95-8DDD-9E4474414332}|Pagamento.Infrastructure\\Pagamento.Infrastructure.csproj|d:\\projetos\\techchallenge - fase 4\\microservico-pagamento\\pagamento.infrastructure\\data\\pagamentodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6BA17CD-E252-4E95-8DDD-9E4474414332}|Pagamento.Infrastructure\\Pagamento.Infrastructure.csproj|solutionrelative:pagamento.infrastructure\\data\\pagamentodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39767C46-27CA-4161-BE8B-33F1D6E75EFE}|Pagamento.Api\\Pagamento.Api.csproj|d:\\projetos\\techchallenge - fase 4\\microservico-pagamento\\pagamento.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39767C46-27CA-4161-BE8B-33F1D6E75EFE}|Pagamento.Api\\Pagamento.Api.csproj|solutionrelative:pagamento.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46445AFE-0F3C-4EA6-B0AA-A02B4867E685}|Pagamento.Application\\Pagamento.Application.csproj|d:\\projetos\\techchallenge - fase 4\\microservico-pagamento\\pagamento.application\\commands\\processcheckoutcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46445AFE-0F3C-4EA6-B0AA-A02B4867E685}|Pagamento.Application\\Pagamento.Application.csproj|solutionrelative:pagamento.application\\commands\\processcheckoutcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39767C46-27CA-4161-BE8B-33F1D6E75EFE}|Pagamento.Api\\Pagamento.Api.csproj|d:\\projetos\\techchallenge - fase 4\\microservico-pagamento\\pagamento.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{39767C46-27CA-4161-BE8B-33F1D6E75EFE}|Pagamento.Api\\Pagamento.Api.csproj|solutionrelative:pagamento.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6BA17CD-E252-4E95-8DDD-9E4474414332}|Pagamento.Infrastructure\\Pagamento.Infrastructure.csproj|d:\\projetos\\techchallenge - fase 4\\microservico-pagamento\\pagamento.infrastructure\\service\\fakepagamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6BA17CD-E252-4E95-8DDD-9E4474414332}|Pagamento.Infrastructure\\Pagamento.Infrastructure.csproj|solutionrelative:pagamento.infrastructure\\service\\fakepagamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6BA17CD-E252-4E95-8DDD-9E4474414332}|Pagamento.Infrastructure\\Pagamento.Infrastructure.csproj|d:\\projetos\\techchallenge - fase 4\\microservico-pagamento\\pagamento.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6BA17CD-E252-4E95-8DDD-9E4474414332}|Pagamento.Infrastructure\\Pagamento.Infrastructure.csproj|solutionrelative:pagamento.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39767C46-27CA-4161-BE8B-33F1D6E75EFE}|Pagamento.Api\\Pagamento.Api.csproj|d:\\projetos\\techchallenge - fase 4\\microservico-pagamento\\pagamento.api\\controllers\\pagamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39767C46-27CA-4161-BE8B-33F1D6E75EFE}|Pagamento.Api\\Pagamento.Api.csproj|solutionrelative:pagamento.api\\controllers\\pagamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEBEE0B8-6597-4744-8B30-73F7F8E6394A}|Pagamento.Domain\\Pagamento.Domain.csproj|d:\\projetos\\techchallenge - fase 4\\microservico-pagamento\\pagamento.domain\\service\\ipagamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEBEE0B8-6597-4744-8B30-73F7F8E6394A}|Pagamento.Domain\\Pagamento.Domain.csproj|solutionrelative:pagamento.domain\\service\\ipagamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PagamentoDbContext.cs",
+              "DocumentMoniker": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Data\\PagamentoDbContext.cs",
+              "RelativeDocumentMoniker": "Pagamento.Infrastructure\\Data\\PagamentoDbContext.cs",
+              "ToolTip": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Data\\PagamentoDbContext.cs",
+              "RelativeToolTip": "Pagamento.Infrastructure\\Data\\PagamentoDbContext.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAYwDkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T06:42:39.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FakePagamentoService.cs",
+              "DocumentMoniker": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Service\\FakePagamentoService.cs",
+              "RelativeDocumentMoniker": "Pagamento.Infrastructure\\Service\\FakePagamentoService.cs",
+              "ToolTip": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Service\\FakePagamentoService.cs",
+              "RelativeToolTip": "Pagamento.Infrastructure\\Service\\FakePagamentoService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T07:20:33.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProcessCheckoutCommandHandler.cs",
+              "DocumentMoniker": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\Commands\\ProcessCheckoutCommandHandler.cs",
+              "RelativeDocumentMoniker": "Pagamento.Application\\Commands\\ProcessCheckoutCommandHandler.cs",
+              "ToolTip": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\Commands\\ProcessCheckoutCommandHandler.cs",
+              "RelativeToolTip": "Pagamento.Application\\Commands\\ProcessCheckoutCommandHandler.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAhwCIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T07:17:59.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Pagamento.Api\\appsettings.json",
+              "ToolTip": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\appsettings.json",
+              "RelativeToolTip": "Pagamento.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T06:34:29.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Pagamento.Api\\Program.cs",
+              "ToolTip": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\Program.cs",
+              "RelativeToolTip": "Pagamento.Api\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T06:02:18.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Pagamento.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "Pagamento.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwCIAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T07:15:50.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IPagamentoService.cs",
+              "DocumentMoniker": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain\\Service\\IPagamentoService.cs",
+              "RelativeDocumentMoniker": "Pagamento.Domain\\Service\\IPagamentoService.cs",
+              "ToolTip": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain\\Service\\IPagamentoService.cs",
+              "RelativeToolTip": "Pagamento.Domain\\Service\\IPagamentoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T07:19:36.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PagamentoController.cs",
+              "DocumentMoniker": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\Controllers\\PagamentoController.cs",
+              "RelativeDocumentMoniker": "Pagamento.Api\\Controllers\\PagamentoController.cs",
+              "ToolTip": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\Controllers\\PagamentoController.cs",
+              "RelativeToolTip": "Pagamento.Api\\Controllers\\PagamentoController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAwwGgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T06:47:54.823Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

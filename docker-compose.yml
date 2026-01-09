@@ -1,1 +1,76 @@
+version: "3.8"
 
+services:
+  pagamento.db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: pagamento-sqlserver
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "Pagamento@2025"
+      MSSQL_PID: "Express"
+    ports:
+      - "1434:1433"
+    volumes:
+      - pagamento-db-data:/var/opt/mssql
+    networks:
+      - pagamento-network
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "/opt/mssql-tools18/bin/sqlcmd",
+          "-S",
+          "localhost",
+          "-U",
+          "sa",
+          "-P",
+          "Pagamento@2025",
+          "-Q",
+          "SELECT 1",
+          "-C",
+          "-N"
+        ]
+      interval: 10s
+      retries: 10
+      timeout: 5s
+      start_period: 30s
+    restart: unless-stopped
+
+  pagamento.api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pagamento-api
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:5001
+
+      #  NOME DA CONNECTION STRING IGUAL AO AddDbContext
+      ConnectionStrings__PagamentoDbConnection: >
+        Server=pagamento.db,1433;
+        Database=PagamentoDb;
+        User Id=sa;
+        Password=Pagamento@2025;
+        TrustServerCertificate=true;
+        MultipleActiveResultSets=true
+
+      # Usa FakePagamentoService
+      UseFakePagamento: "true"
+
+      # Só será usado se UseFakePagamento=false
+      MercadoPago__AccessToken: ${MERCADOPAGO_TOKEN}
+    ports:
+      - "5001:5001"
+    depends_on:
+      pagamento.db:
+        condition: service_healthy
+    networks:
+      - pagamento-network
+    restart: unless-stopped
+
+networks:
+  pagamento-network:
+    driver: bridge
+
+volumes:
+  pagamento-db-data:
