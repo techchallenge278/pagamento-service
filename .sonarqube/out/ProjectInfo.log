@@ -1,0 +1,32 @@
+Product projects
+---------------------------------------
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Domain\Pagamento.Domain.csproj
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Application\Pagamento.Application.csproj
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Infrastructure\Pagamento.Infrastructure.csproj
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Api\Pagamento.Api.csproj
+
+
+Test projects
+---------------------------------------
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Pagamento.Tests.csproj
+
+
+Invalid projects
+---------------------------------------
+{none}
+
+
+Skipped projects
+---------------------------------------
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Domain\Pagamento.Domain.csproj
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Application\Pagamento.Application.csproj
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Infrastructure\Pagamento.Infrastructure.csproj
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Api\Pagamento.Api.csproj
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Pagamento.Tests.csproj
+
+
+Excluded projects
+---------------------------------------
+{none}
+
+

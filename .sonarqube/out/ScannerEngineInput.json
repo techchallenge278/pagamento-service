@@ -1,0 +1,468 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.0"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1768948472000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "pagamento"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento"
+    },
+    {
+      "key": "sonar.sources",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.config\\dotnet-tools.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.vs\\VSWorkspaceState.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.vs\\MicroServico-Pagamento\\v17\\DocumentLayout.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.vs\\Pagamento\\config\\applicationhost.config,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.vs\\Pagamento\\v17\\DocumentLayout.backup.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.vs\\Pagamento\\v17\\DocumentLayout.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\docker-compose.yml,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Dockerfile"
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "CE40FA5D-CBFF-4D74-877A-1BBFB62EBF7F,A8CA0DC2-6D3E-4607-9A1E-E0A60D4AC5EC,7E170173-8D3C-4861-A2D4-13F51C4DA30C,EBAEED12-78B5-41AE-B4AF-7B481103E82A,7E1B3289-C508-48E9-93EC-77399A9B24D4,BEBEE0B8-6597-4744-8B30-73F7F8E6394A,46445AFE-0F3C-4EA6-B0AA-A02B4867E685,C6BA17CD-E252-4E95-8DDD-9E4474414332,39767C46-27CA-4161-BE8B-33F1D6E75EFE,B2B37B1D-4723-4BCA-B32C-02904B51B91C"
+    },
+    {
+      "key": "CE40FA5D-CBFF-4D74-877A-1BBFB62EBF7F.sonar.projectKey",
+      "value": "pagamento:CE40FA5D-CBFF-4D74-877A-1BBFB62EBF7F"
+    },
+    {
+      "key": "CE40FA5D-CBFF-4D74-877A-1BBFB62EBF7F.sonar.projectName",
+      "value": "Pagamento.Domain"
+    },
+    {
+      "key": "CE40FA5D-CBFF-4D74-877A-1BBFB62EBF7F.sonar.projectBaseDir",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain"
+    },
+    {
+      "key": "CE40FA5D-CBFF-4D74-877A-1BBFB62EBF7F.sonar.working.directory",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "CE40FA5D-CBFF-4D74-877A-1BBFB62EBF7F.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "CE40FA5D-CBFF-4D74-877A-1BBFB62EBF7F.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "CE40FA5D-CBFF-4D74-877A-1BBFB62EBF7F.sonar.sources",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain\\Entities\\Pagamento.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain\\Repositories\\IPagamentoRepository .cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain\\Service\\IPagamentoService.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain\\Shared\\Entities\\Entity.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain\\Shared\\Entities\\IEntity.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain\\Shared\\Exceptions\\DomainException.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain\\Shared\\Repositories\\IRepository.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain\\ValueObjects\\PagamentoStatus.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain\\obj\\Pagamento.Domain.csproj.nuget.dgspec.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain\\obj\\project.assets.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain\\bin\\Debug\\net8.0\\Pagamento.Domain.deps.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain\\obj\\Debug\\net8.0\\Pagamento.Domain.sourcelink.json"
+    },
+    {
+      "key": "CE40FA5D-CBFF-4D74-877A-1BBFB62EBF7F.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\0"
+    },
+    {
+      "key": "CE40FA5D-CBFF-4D74-877A-1BBFB62EBF7F.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\0\\Issues.json"
+    },
+    {
+      "key": "CE40FA5D-CBFF-4D74-877A-1BBFB62EBF7F.sonar.cs.scanner.telemetry",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "A8CA0DC2-6D3E-4607-9A1E-E0A60D4AC5EC.sonar.projectKey",
+      "value": "pagamento:A8CA0DC2-6D3E-4607-9A1E-E0A60D4AC5EC"
+    },
+    {
+      "key": "A8CA0DC2-6D3E-4607-9A1E-E0A60D4AC5EC.sonar.projectName",
+      "value": "Pagamento.Application"
+    },
+    {
+      "key": "A8CA0DC2-6D3E-4607-9A1E-E0A60D4AC5EC.sonar.projectBaseDir",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application"
+    },
+    {
+      "key": "A8CA0DC2-6D3E-4607-9A1E-E0A60D4AC5EC.sonar.working.directory",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\.sonar\\mod1"
+    },
+    {
+      "key": "A8CA0DC2-6D3E-4607-9A1E-E0A60D4AC5EC.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "A8CA0DC2-6D3E-4607-9A1E-E0A60D4AC5EC.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "A8CA0DC2-6D3E-4607-9A1E-E0A60D4AC5EC.sonar.sources",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\obj\\Pagamento.Application.csproj.nuget.dgspec.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\obj\\project.assets.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\bin\\Debug\\net8.0\\Pagamento.Application.deps.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\obj\\Debug\\net8.0\\Pagamento.Application.sourcelink.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\Commands\\ConfirmPagamentoCommand.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\Commands\\ConfirmPagamentoCommandHandler.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\Commands\\ConfirmPagamentoCommandValidator.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\Commands\\ProcessCheckoutCommand.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\Commands\\ProcessCheckoutCommandHandler.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\Common\\Exceptions\\NotFoundException.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\Common\\Exceptions\\ValidationException.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\DependencyInjection.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\DTOs\\ConfirmPagamentoDto.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\DTOs\\ProcessCheckoutDto.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\Events\\EventPublisher.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\Events\\IEventPublisher.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\Queries\\GetPagamentoStatusQuery.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\Queries\\GetPagamentoStatusQueryHandler.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application\\Services\\IPedidoServiceClient.cs"
+    },
+    {
+      "key": "A8CA0DC2-6D3E-4607-9A1E-E0A60D4AC5EC.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\1"
+    },
+    {
+      "key": "A8CA0DC2-6D3E-4607-9A1E-E0A60D4AC5EC.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\1\\Issues.json"
+    },
+    {
+      "key": "A8CA0DC2-6D3E-4607-9A1E-E0A60D4AC5EC.sonar.cs.scanner.telemetry",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\1\\Telemetry.json"
+    },
+    {
+      "key": "7E170173-8D3C-4861-A2D4-13F51C4DA30C.sonar.projectKey",
+      "value": "pagamento:7E170173-8D3C-4861-A2D4-13F51C4DA30C"
+    },
+    {
+      "key": "7E170173-8D3C-4861-A2D4-13F51C4DA30C.sonar.projectName",
+      "value": "Pagamento.Infrastructure"
+    },
+    {
+      "key": "7E170173-8D3C-4861-A2D4-13F51C4DA30C.sonar.projectBaseDir",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure"
+    },
+    {
+      "key": "7E170173-8D3C-4861-A2D4-13F51C4DA30C.sonar.working.directory",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\.sonar\\mod2"
+    },
+    {
+      "key": "7E170173-8D3C-4861-A2D4-13F51C4DA30C.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "7E170173-8D3C-4861-A2D4-13F51C4DA30C.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "7E170173-8D3C-4861-A2D4-13F51C4DA30C.sonar.sources",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\obj\\Pagamento.Infrastructure.csproj.nuget.dgspec.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\obj\\project.assets.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\bin\\Debug\\net8.0\\Pagamento.Infrastructure.deps.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\bin\\Debug\\net8.0\\Pagamento.Infrastructure.runtimeconfig.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\obj\\Debug\\net8.0\\Pagamento.Infrastructure.sourcelink.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Data\\Mappings\\PagamentoMapping.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Data\\PagamentoDbContext.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Data\\RepositoryBase.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\DependencyInjection.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Migrations\\20260109075156_InitialPagamento.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Migrations\\20260109075156_InitialPagamento.Designer.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Migrations\\PagamentoDbContextModelSnapshot.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Repositories\\PagamentoRepository.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Service\\FakePagamentoService.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Service\\MercadoPagoPagamentoService.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Service\\PedidoServiceClient.cs"
+    },
+    {
+      "key": "7E170173-8D3C-4861-A2D4-13F51C4DA30C.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\2"
+    },
+    {
+      "key": "7E170173-8D3C-4861-A2D4-13F51C4DA30C.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\2\\Issues.json"
+    },
+    {
+      "key": "7E170173-8D3C-4861-A2D4-13F51C4DA30C.sonar.cs.scanner.telemetry",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\2\\Telemetry.json"
+    },
+    {
+      "key": "EBAEED12-78B5-41AE-B4AF-7B481103E82A.sonar.projectKey",
+      "value": "pagamento:EBAEED12-78B5-41AE-B4AF-7B481103E82A"
+    },
+    {
+      "key": "EBAEED12-78B5-41AE-B4AF-7B481103E82A.sonar.projectName",
+      "value": "Pagamento.Api"
+    },
+    {
+      "key": "EBAEED12-78B5-41AE-B4AF-7B481103E82A.sonar.projectBaseDir",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api"
+    },
+    {
+      "key": "EBAEED12-78B5-41AE-B4AF-7B481103E82A.sonar.working.directory",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\.sonar\\mod3"
+    },
+    {
+      "key": "EBAEED12-78B5-41AE-B4AF-7B481103E82A.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "EBAEED12-78B5-41AE-B4AF-7B481103E82A.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "EBAEED12-78B5-41AE-B4AF-7B481103E82A.sonar.sources",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\appsettings.Development.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\appsettings.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\obj\\Pagamento.Api.csproj.nuget.dgspec.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\obj\\project.assets.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\Properties\\launchSettings.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\bin\\Debug\\net8.0\\appsettings.Development.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\bin\\Debug\\net8.0\\appsettings.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\bin\\Debug\\net8.0\\Pagamento.Api.deps.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\bin\\Debug\\net8.0\\Pagamento.Api.runtimeconfig.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\bin\\Debug\\net8.0\\Pagamento.Api.staticwebassets.endpoints.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\obj\\Debug\\net8.0\\ApiEndpoints.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\obj\\Debug\\net8.0\\Pagamento.Api.sourcelink.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\obj\\Debug\\net8.0\\rjsmcshtml.dswa.cache.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\obj\\Debug\\net8.0\\rjsmrazor.dswa.cache.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\obj\\Debug\\net8.0\\rpswa.dswa.cache.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\obj\\Debug\\net8.0\\staticwebassets.build.endpoints.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\obj\\Debug\\net8.0\\staticwebassets.build.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\obj\\Debug\\net8.0\\EndpointInfo\\Pagamento.Api.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\Controllers\\PagamentoController.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\Controllers\\WebhookController.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\Filters\\ApiExceptionFilterAttribute.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\Models\\ErrorResponse.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\Program.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\obj\\Debug\\net8.0\\Pagamento.Api.GlobalUsings.g.cs,\"D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs\",D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\obj\\Debug\\net8.0\\Pagamento.Api.AssemblyInfo.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\obj\\Debug\\net8.0\\Pagamento.Api.MvcApplicationPartsAssemblyInfo.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api\\Pagamento.Api.http"
+    },
+    {
+      "key": "EBAEED12-78B5-41AE-B4AF-7B481103E82A.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\3"
+    },
+    {
+      "key": "EBAEED12-78B5-41AE-B4AF-7B481103E82A.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\3\\Issues.json"
+    },
+    {
+      "key": "EBAEED12-78B5-41AE-B4AF-7B481103E82A.sonar.cs.scanner.telemetry",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\3\\Telemetry.json"
+    },
+    {
+      "key": "7E1B3289-C508-48E9-93EC-77399A9B24D4.sonar.projectKey",
+      "value": "pagamento:7E1B3289-C508-48E9-93EC-77399A9B24D4"
+    },
+    {
+      "key": "7E1B3289-C508-48E9-93EC-77399A9B24D4.sonar.projectName",
+      "value": "Pagamento.Tests"
+    },
+    {
+      "key": "7E1B3289-C508-48E9-93EC-77399A9B24D4.sonar.projectBaseDir",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests"
+    },
+    {
+      "key": "7E1B3289-C508-48E9-93EC-77399A9B24D4.sonar.working.directory",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\.sonar\\mod4"
+    },
+    {
+      "key": "7E1B3289-C508-48E9-93EC-77399A9B24D4.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "7E1B3289-C508-48E9-93EC-77399A9B24D4.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "7E1B3289-C508-48E9-93EC-77399A9B24D4.sonar.tests",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\obj\\Pagamento.Tests.csproj.nuget.dgspec.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\obj\\project.assets.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\bin\\Debug\\net9.0\\appsettings.Development.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\bin\\Debug\\net9.0\\appsettings.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\bin\\Debug\\net9.0\\Pagamento.Api.deps.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\bin\\Debug\\net9.0\\Pagamento.Api.runtimeconfig.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\bin\\Debug\\net9.0\\Pagamento.Api.staticwebassets.endpoints.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\bin\\Debug\\net9.0\\Pagamento.Tests.deps.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\bin\\Debug\\net9.0\\Pagamento.Tests.runtimeconfig.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\obj\\Debug\\net9.0\\Pagamento.Tests.sourcelink.json,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Api\\Controllers\\PagamentoControllerTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Api\\Controllers\\WebhookControllerTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Api\\Filters\\ApiExceptionFilterAttributeTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Api\\Models\\ErrorResponseTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Application\\Commands\\ConfirmPagamentoCommandHandlerTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Application\\Commands\\ProcessCheckoutCommandHandlerTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Application\\Common\\Exceptions\\NotFoundExceptionTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Application\\Common\\Exceptions\\ValidationExceptionTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Application\\Queries\\GetPagamentoStatusQueryHandlerTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Domain\\Payments\\PagamentoTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Domain\\Shared\\Entities\\EntityTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Domain\\Shared\\Exceptions\\DomainExceptionTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Infrastructure\\Data\\RepositoryBaseTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Infrastructure\\DependencyInjectionTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Infrastructure\\Repositories\\PagamentoRepositoryTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Infrastructure\\Services\\FakePagamentoServiceTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Infrastructure\\Services\\MercadoPagoPagamentoServiceTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Infrastructure\\Services\\PedidoServiceClientTests.cs,D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\coverage.opencover.xml"
+    },
+    {
+      "key": "7E1B3289-C508-48E9-93EC-77399A9B24D4.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\4"
+    },
+    {
+      "key": "7E1B3289-C508-48E9-93EC-77399A9B24D4.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\4\\Issues.json"
+    },
+    {
+      "key": "7E1B3289-C508-48E9-93EC-77399A9B24D4.sonar.cs.scanner.telemetry",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\4\\Telemetry.json"
+    },
+    {
+      "key": "BEBEE0B8-6597-4744-8B30-73F7F8E6394A.sonar.projectKey",
+      "value": "pagamento:BEBEE0B8-6597-4744-8B30-73F7F8E6394A"
+    },
+    {
+      "key": "BEBEE0B8-6597-4744-8B30-73F7F8E6394A.sonar.projectName",
+      "value": "Pagamento.Domain"
+    },
+    {
+      "key": "BEBEE0B8-6597-4744-8B30-73F7F8E6394A.sonar.projectBaseDir",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Domain"
+    },
+    {
+      "key": "BEBEE0B8-6597-4744-8B30-73F7F8E6394A.sonar.working.directory",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\.sonar\\mod5"
+    },
+    {
+      "key": "BEBEE0B8-6597-4744-8B30-73F7F8E6394A.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "BEBEE0B8-6597-4744-8B30-73F7F8E6394A.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "BEBEE0B8-6597-4744-8B30-73F7F8E6394A.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "BEBEE0B8-6597-4744-8B30-73F7F8E6394A.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\5"
+    },
+    {
+      "key": "BEBEE0B8-6597-4744-8B30-73F7F8E6394A.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\5\\Issues.json"
+    },
+    {
+      "key": "BEBEE0B8-6597-4744-8B30-73F7F8E6394A.sonar.cs.scanner.telemetry",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\5\\Telemetry.json"
+    },
+    {
+      "key": "46445AFE-0F3C-4EA6-B0AA-A02B4867E685.sonar.projectKey",
+      "value": "pagamento:46445AFE-0F3C-4EA6-B0AA-A02B4867E685"
+    },
+    {
+      "key": "46445AFE-0F3C-4EA6-B0AA-A02B4867E685.sonar.projectName",
+      "value": "Pagamento.Application"
+    },
+    {
+      "key": "46445AFE-0F3C-4EA6-B0AA-A02B4867E685.sonar.projectBaseDir",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Application"
+    },
+    {
+      "key": "46445AFE-0F3C-4EA6-B0AA-A02B4867E685.sonar.working.directory",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\.sonar\\mod6"
+    },
+    {
+      "key": "46445AFE-0F3C-4EA6-B0AA-A02B4867E685.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "46445AFE-0F3C-4EA6-B0AA-A02B4867E685.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "46445AFE-0F3C-4EA6-B0AA-A02B4867E685.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "46445AFE-0F3C-4EA6-B0AA-A02B4867E685.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\6"
+    },
+    {
+      "key": "46445AFE-0F3C-4EA6-B0AA-A02B4867E685.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\6\\Issues.json"
+    },
+    {
+      "key": "46445AFE-0F3C-4EA6-B0AA-A02B4867E685.sonar.cs.scanner.telemetry",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\6\\Telemetry.json"
+    },
+    {
+      "key": "C6BA17CD-E252-4E95-8DDD-9E4474414332.sonar.projectKey",
+      "value": "pagamento:C6BA17CD-E252-4E95-8DDD-9E4474414332"
+    },
+    {
+      "key": "C6BA17CD-E252-4E95-8DDD-9E4474414332.sonar.projectName",
+      "value": "Pagamento.Infrastructure"
+    },
+    {
+      "key": "C6BA17CD-E252-4E95-8DDD-9E4474414332.sonar.projectBaseDir",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure"
+    },
+    {
+      "key": "C6BA17CD-E252-4E95-8DDD-9E4474414332.sonar.working.directory",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\.sonar\\mod7"
+    },
+    {
+      "key": "C6BA17CD-E252-4E95-8DDD-9E4474414332.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "C6BA17CD-E252-4E95-8DDD-9E4474414332.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "C6BA17CD-E252-4E95-8DDD-9E4474414332.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "C6BA17CD-E252-4E95-8DDD-9E4474414332.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\7"
+    },
+    {
+      "key": "C6BA17CD-E252-4E95-8DDD-9E4474414332.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\7\\Issues.json"
+    },
+    {
+      "key": "C6BA17CD-E252-4E95-8DDD-9E4474414332.sonar.cs.scanner.telemetry",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\7\\Telemetry.json"
+    },
+    {
+      "key": "39767C46-27CA-4161-BE8B-33F1D6E75EFE.sonar.projectKey",
+      "value": "pagamento:39767C46-27CA-4161-BE8B-33F1D6E75EFE"
+    },
+    {
+      "key": "39767C46-27CA-4161-BE8B-33F1D6E75EFE.sonar.projectName",
+      "value": "Pagamento.Api"
+    },
+    {
+      "key": "39767C46-27CA-4161-BE8B-33F1D6E75EFE.sonar.projectBaseDir",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Api"
+    },
+    {
+      "key": "39767C46-27CA-4161-BE8B-33F1D6E75EFE.sonar.working.directory",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\.sonar\\mod8"
+    },
+    {
+      "key": "39767C46-27CA-4161-BE8B-33F1D6E75EFE.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "39767C46-27CA-4161-BE8B-33F1D6E75EFE.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "39767C46-27CA-4161-BE8B-33F1D6E75EFE.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "39767C46-27CA-4161-BE8B-33F1D6E75EFE.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\8"
+    },
+    {
+      "key": "39767C46-27CA-4161-BE8B-33F1D6E75EFE.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\8\\Issues.json"
+    },
+    {
+      "key": "39767C46-27CA-4161-BE8B-33F1D6E75EFE.sonar.cs.scanner.telemetry",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\8\\Telemetry.json"
+    },
+    {
+      "key": "B2B37B1D-4723-4BCA-B32C-02904B51B91C.sonar.projectKey",
+      "value": "pagamento:B2B37B1D-4723-4BCA-B32C-02904B51B91C"
+    },
+    {
+      "key": "B2B37B1D-4723-4BCA-B32C-02904B51B91C.sonar.projectName",
+      "value": "Pagamento.Tests"
+    },
+    {
+      "key": "B2B37B1D-4723-4BCA-B32C-02904B51B91C.sonar.projectBaseDir",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests"
+    },
+    {
+      "key": "B2B37B1D-4723-4BCA-B32C-02904B51B91C.sonar.working.directory",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\.sonar\\mod9"
+    },
+    {
+      "key": "B2B37B1D-4723-4BCA-B32C-02904B51B91C.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "B2B37B1D-4723-4BCA-B32C-02904B51B91C.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "B2B37B1D-4723-4BCA-B32C-02904B51B91C.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "B2B37B1D-4723-4BCA-B32C-02904B51B91C.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\9"
+    },
+    {
+      "key": "B2B37B1D-4723-4BCA-B32C-02904B51B91C.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\9\\Issues.json"
+    },
+    {
+      "key": "B2B37B1D-4723-4BCA-B32C-02904B51B91C.sonar.cs.scanner.telemetry",
+      "value": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\.sonarqube\\out\\9\\Telemetry.json"
+    },
+    {
+      "key": "sonar.login",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    },
+    {
+      "key": "sonar.cs.opencover.reportsPaths",
+      "value": "**/coverage.opencover.xml"
+    },
+    {
+      "key": "sonar.coverage.exclusions",
+      "value": "**/Program.cs"
+    },
+    {
+      "key": "sonar.exclusions",
+      "value": "**/coverage.opencover.xml"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}

@@ -4,7 +4,7 @@ using MediatR;
 using Microsoft.Extensions.Logging;
 using Pagamento.Application.Queries;
 
-namespace FastFood.Payment.Application.Queries;
+namespace Pagamento.Application.Queries;
 
 /// <summary>
 /// Handler para processar a query de status do pagamento

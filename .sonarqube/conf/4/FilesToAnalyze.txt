@@ -1,0 +1,25 @@
+﻿D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Api\Controllers\PagamentoControllerTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Api\Controllers\WebhookControllerTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Api\Filters\ApiExceptionFilterAttributeTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Api\Models\ErrorResponseTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Application\Commands\ConfirmPagamentoCommandHandlerTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Application\Commands\ProcessCheckoutCommandHandlerTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Application\Common\Exceptions\NotFoundExceptionTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Application\Common\Exceptions\ValidationExceptionTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Application\Queries\GetPagamentoStatusQueryHandlerTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Domain\Payments\PagamentoTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Domain\Shared\Entities\EntityTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Domain\Shared\Exceptions\DomainExceptionTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Infrastructure\Data\RepositoryBaseTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Infrastructure\DependencyInjectionTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Infrastructure\Repositories\PagamentoRepositoryTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Infrastructure\Services\FakePagamentoServiceTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Infrastructure\Services\MercadoPagoPagamentoServiceTests.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Infrastructure\Services\PedidoServiceClientTests.cs
+C:\Users\amand\.nuget\packages\microsoft.net.test.sdk\17.12.0\build\netcoreapp3.1\Microsoft.NET.Test.Sdk.Program.cs
+C:\Users\amand\.nuget\packages\microsoft.testplatform.testhost\17.12.0\build\netcoreapp3.1\x64\testhost.exe
+C:\Users\amand\.nuget\packages\microsoft.testplatform.testhost\17.12.0\build\netcoreapp3.1\x64\testhost.dll
+C:\Users\amand\.nuget\packages\xunit.runner.visualstudio\2.8.2\build\net6.0\xunit.runner.visualstudio.testadapter.dll
+C:\Users\amand\.nuget\packages\xunit.runner.visualstudio\2.8.2\build\net6.0\xunit.runner.reporters.netcoreapp10.dll
+C:\Users\amand\.nuget\packages\xunit.runner.visualstudio\2.8.2\build\net6.0\xunit.runner.utility.netcoreapp10.dll
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\coverage.opencover.xml

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Pagamento.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8597e121e9f1f44c2dd05a31155d6d135a6f3be0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9ff65f06eb82286f9f1371245aea15d82d43a151")]
 [assembly: System.Reflection.AssemblyProductAttribute("Pagamento.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Pagamento.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

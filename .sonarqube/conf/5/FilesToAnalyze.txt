@@ -1,0 +1,8 @@
+﻿D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Domain\Entities\Pagamento.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Domain\Repositories\IPagamentoRepository .cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Domain\Service\IPagamentoService.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Domain\Shared\Entities\Entity.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Domain\Shared\Entities\IEntity.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Domain\Shared\Exceptions\DomainException.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Domain\Shared\Repositories\IRepository.cs
+D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Domain\ValueObjects\PagamentoStatus.cs

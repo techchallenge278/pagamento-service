@@ -1,0 +1,1 @@
+ˆRrD:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Infrastructure\Pagamento.Infrastructure.csproj¢net8.0òCSharp12

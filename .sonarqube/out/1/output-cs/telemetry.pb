@@ -1,0 +1,1 @@
+‚RlD:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Application\Pagamento.Application.csproj¢net8.0òCSharp12

@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pagamento.Application", "Pa
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pagamento.Infrastructure", "Pagamento.Infrastructure\Pagamento.Infrastructure.csproj", "{C6BA17CD-E252-4E95-8DDD-9E4474414332}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pagamento.Tests", "Pagamento.Tests\Pagamento.Tests.csproj", "{B2B37B1D-4723-4BCA-B32C-02904B51B91C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{C6BA17CD-E252-4E95-8DDD-9E4474414332}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C6BA17CD-E252-4E95-8DDD-9E4474414332}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C6BA17CD-E252-4E95-8DDD-9E4474414332}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2B37B1D-4723-4BCA-B32C-02904B51B91C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2B37B1D-4723-4BCA-B32C-02904B51B91C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2B37B1D-4723-4BCA-B32C-02904B51B91C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2B37B1D-4723-4BCA-B32C-02904B51B91C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

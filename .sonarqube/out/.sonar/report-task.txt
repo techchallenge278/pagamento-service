@@ -1,0 +1,6 @@
+projectKey=pagamento
+serverUrl=http://localhost:9000
+serverVersion=26.1.0.118079
+dashboardUrl=http://localhost:9000/dashboard?id=pagamento
+ceTaskId=04db6b38-c18d-4bac-910c-404da5e5ebd1
+ceTaskUrl=http://localhost:9000/api/ce/task?id=04db6b38-c18d-4bac-910c-404da5e5ebd1

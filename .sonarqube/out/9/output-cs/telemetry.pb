@@ -1,0 +1,1 @@
+vR`D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Tests\Pagamento.Tests.csproj¢net9.0òCSharp13

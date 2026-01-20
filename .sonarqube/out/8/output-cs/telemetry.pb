@@ -1,0 +1,1 @@
+rR\D:\Projetos\techChallenge - Fase 4\MicroServico-Pagamento\Pagamento.Api\Pagamento.Api.csproj¢net8.0òCSharp12

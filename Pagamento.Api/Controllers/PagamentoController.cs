@@ -8,7 +8,7 @@ using Microsoft.AspNetCore.Mvc;
 using System.ComponentModel.DataAnnotations;
 
 
-namespace FastFood.Payment.Api.Controllers;
+namespace Pagamento.Api.Controllers;
 
 /// <summary>
 /// Controlador para gerenciamento de pagamentos
@@ -74,7 +74,7 @@ public class PagamentoController : ControllerBase
                 result.PagamentoId, result.PedidoId);
 
             return CreatedAtAction(
-                nameof(GetPaymentStatus),
+                nameof(GetPagamentoStatus),
                 new { pedidoId = result.PedidoId },
                 result);
         }
@@ -108,7 +108,7 @@ public class PagamentoController : ControllerBase
     [ProducesResponseType(typeof(ConfirmPagamentoCommandResult), StatusCodes.Status200OK)]
     [ProducesResponseType(typeof(ErrorResponse), StatusCodes.Status400BadRequest)]
     [ProducesResponseType(typeof(ErrorResponse), StatusCodes.Status404NotFound)]
-    public async Task<IActionResult> ConfirmPayment(
+    public async Task<IActionResult> ConfirmPagamento(
         [FromRoute] Guid pedidoId,
         [FromQuery] string? preferenceId = null,
         [FromQuery] string? pagamentoId = null)
@@ -165,7 +165,7 @@ public class PagamentoController : ControllerBase
     [HttpGet("status/{pedidoId:guid}")]
     [ProducesResponseType(typeof(GetPagamentoStatusQueryResult), StatusCodes.Status200OK)]
     [ProducesResponseType(typeof(ErrorResponse), StatusCodes.Status404NotFound)]
-    public async Task<IActionResult> GetPaymentStatus([FromRoute] Guid pedidoId)
+    public async Task<IActionResult> GetPagamentoStatus([FromRoute] Guid pedidoId)
     {
         _logger.LogInformation("Buscando status do pagamento para pedido {PedidoId}", pedidoId);
 
