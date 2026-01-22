@@ -1,4 +1,4 @@
-using Pagamento.Api.Controllers;
+﻿using Pagamento.Api.Controllers;
 using Pagamento.Api.Models;
 using Pagamento.Application.Commands;
 using Pagamento.Application.Common.Exceptions;
@@ -10,6 +10,9 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
 using Moq;
 using Xunit;
+using System.Globalization;
+using System.Text;
+using System.Linq;
 
 namespace Pagamento.Tests.Api.Controllers;
 
@@ -24,6 +27,26 @@ public class PagamentoControllerTests
         _mediatorMock = new Mock<IMediator>();
         _loggerMock = new Mock<ILogger<PagamentoController>>();
         _controller = new PagamentoController(_mediatorMock.Object, _loggerMock.Object);
+    }
+
+    // ✅ Normalização robusta (resolve "não" vs "não" no Linux do GitHub Actions)
+    private static string Normalize(string text)
+    {
+        if (string.IsNullOrWhiteSpace(text))
+            return string.Empty;
+
+        // FormD separa letras + marcas (til/acentos). Removemos as marcas NonSpacingMark.
+        var normalized = text.Normalize(NormalizationForm.FormD);
+        var sb = new StringBuilder(normalized.Length);
+
+        foreach (var c in normalized)
+        {
+            var category = CharUnicodeInfo.GetUnicodeCategory(c);
+            if (category != UnicodeCategory.NonSpacingMark)
+                sb.Append(c);
+        }
+
+        return sb.ToString().ToLowerInvariant();
     }
 
     [Fact]
@@ -322,6 +345,7 @@ public class PagamentoControllerTests
         var objectResult = result as ObjectResult;
         objectResult!.StatusCode.Should().Be(500);
     }
+
     [Fact]
     public async Task GetPagamentoStatus_WhenErrorIsNull_ShouldReturnDefaultMessage()
     {
@@ -343,7 +367,9 @@ public class PagamentoControllerTests
         // Assert
         var notFound = result.Should().BeOfType<NotFoundObjectResult>().Subject;
         var error = notFound.Value.Should().BeOfType<ErrorResponse>().Subject;
-        error.Errors.Should().Contain("Pagamento n�o encontrado");
-    }
 
+        // ✅ Normaliza pra não quebrar com "não" virando "não" no runner Linux
+        var normalizedErrors = error.Errors.Select(Normalize).ToList();
+        normalizedErrors.Should().Contain(e => e.Contains("pagamento nao encontrado"));
+    }
 }

@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B2B37B1D-4723-4BCA-B32C-02904B51B91C}|Pagamento.Tests\\Pagamento.Tests.csproj|d:\\projetos\\techchallenge - fase 4\\microservico-pagamento\\pagamento.tests\\api\\controllers\\pagamentocontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2B37B1D-4723-4BCA-B32C-02904B51B91C}|Pagamento.Tests\\Pagamento.Tests.csproj|solutionrelative:pagamento.tests\\api\\controllers\\pagamentocontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B2B37B1D-4723-4BCA-B32C-02904B51B91C}|Pagamento.Tests\\Pagamento.Tests.csproj|d:\\projetos\\techchallenge - fase 4\\microservico-pagamento\\pagamento.tests\\infrastructure\\services\\mercadopagopagamentoservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2B37B1D-4723-4BCA-B32C-02904B51B91C}|Pagamento.Tests\\Pagamento.Tests.csproj|solutionrelative:pagamento.tests\\infrastructure\\services\\mercadopagopagamentoservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B2B37B1D-4723-4BCA-B32C-02904B51B91C}|Pagamento.Tests\\Pagamento.Tests.csproj|d:\\projetos\\techchallenge - fase 4\\microservico-pagamento\\pagamento.tests\\api\\controllers\\webhookcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2B37B1D-4723-4BCA-B32C-02904B51B91C}|Pagamento.Tests\\Pagamento.Tests.csproj|solutionrelative:pagamento.tests\\api\\controllers\\webhookcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2B37B1D-4723-4BCA-B32C-02904B51B91C}|Pagamento.Tests\\Pagamento.Tests.csproj|d:\\projetos\\techchallenge - fase 4\\microservico-pagamento\\pagamento.tests\\api\\controllers\\pagamentocontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2B37B1D-4723-4BCA-B32C-02904B51B91C}|Pagamento.Tests\\Pagamento.Tests.csproj|solutionrelative:pagamento.tests\\api\\controllers\\pagamentocontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C6BA17CD-E252-4E95-8DDD-9E4474414332}|Pagamento.Infrastructure\\Pagamento.Infrastructure.csproj|d:\\projetos\\techchallenge - fase 4\\microservico-pagamento\\pagamento.infrastructure\\service\\pedidoserviceclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -70,11 +70,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "MercadoPagoPagamentoServiceTests.cs",
               "DocumentMoniker": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Infrastructure\\Services\\MercadoPagoPagamentoServiceTests.cs",
               "RelativeDocumentMoniker": "Pagamento.Tests\\Infrastructure\\Services\\MercadoPagoPagamentoServiceTests.cs",
@@ -87,19 +87,6 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "WebhookControllerTests.cs",
-              "DocumentMoniker": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Api\\Controllers\\WebhookControllerTests.cs",
-              "RelativeDocumentMoniker": "Pagamento.Tests\\Api\\Controllers\\WebhookControllerTests.cs",
-              "ToolTip": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Api\\Controllers\\WebhookControllerTests.cs",
-              "RelativeToolTip": "Pagamento.Tests\\Api\\Controllers\\WebhookControllerTests.cs",
-              "ViewState": "AgIAALcAAAAAAAAAAAAAAMMAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T21:54:40.157Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 3,
               "Title": "PedidoServiceClient.cs",
               "DocumentMoniker": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Infrastructure\\Service\\PedidoServiceClient.cs",
@@ -108,8 +95,32 @@
               "RelativeToolTip": "Pagamento.Infrastructure\\Service\\PedidoServiceClient.cs",
               "ViewState": "AgIAADAAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T20:14:24.824Z",
+              "WhenOpened": "2026-01-20T20:14:24.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PagamentoControllerTests.cs",
+              "DocumentMoniker": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Api\\Controllers\\PagamentoControllerTests.cs",
+              "RelativeDocumentMoniker": "Pagamento.Tests\\Api\\Controllers\\PagamentoControllerTests.cs",
+              "ToolTip": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Api\\Controllers\\PagamentoControllerTests.cs",
+              "RelativeToolTip": "Pagamento.Tests\\Api\\Controllers\\PagamentoControllerTests.cs",
+              "ViewState": "AgIAAFEBAAAAAAAAAAAwwFoBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:45:26.149Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebhookControllerTests.cs",
+              "DocumentMoniker": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Api\\Controllers\\WebhookControllerTests.cs",
+              "RelativeDocumentMoniker": "Pagamento.Tests\\Api\\Controllers\\WebhookControllerTests.cs",
+              "ToolTip": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Api\\Controllers\\WebhookControllerTests.cs",
+              "RelativeToolTip": "Pagamento.Tests\\Api\\Controllers\\WebhookControllerTests.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAAAMMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:54:40.157Z"
             },
             {
               "$type": "Document",
@@ -121,8 +132,7 @@
               "RelativeToolTip": "Pagamento.Tests\\Infrastructure\\Services\\PedidoServiceClientTests.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T20:13:59.816Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T20:13:59.816Z"
             },
             {
               "$type": "Document",
@@ -134,21 +144,7 @@
               "RelativeToolTip": "Pagamento.Domain\\Entities\\Pagamento.cs",
               "ViewState": "AgIAAC4AAAAAAAAAAAAwwFIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T20:10:56.975Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PagamentoControllerTests.cs",
-              "DocumentMoniker": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Api\\Controllers\\PagamentoControllerTests.cs",
-              "RelativeDocumentMoniker": "Pagamento.Tests\\Api\\Controllers\\PagamentoControllerTests.cs",
-              "ToolTip": "D:\\Projetos\\techChallenge - Fase 4\\MicroServico-Pagamento\\Pagamento.Tests\\Api\\Controllers\\PagamentoControllerTests.cs",
-              "RelativeToolTip": "Pagamento.Tests\\Api\\Controllers\\PagamentoControllerTests.cs",
-              "ViewState": "AgIAADUBAAAAAAAAAAAAAEYBAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T19:45:26.149Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T20:10:56.975Z"
             },
             {
               "$type": "Document",
@@ -160,8 +156,7 @@
               "RelativeToolTip": "Pagamento.Tests\\Domain\\Payments\\PagamentoTests.cs",
               "ViewState": "AgIAAGkAAAAAAAAAAAAwwI0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T20:10:37.248Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T20:10:37.248Z"
             },
             {
               "$type": "Document",
@@ -173,8 +168,7 @@
               "RelativeToolTip": "Pagamento.Application\\Commands\\ProcessCheckoutCommandHandler.cs",
               "ViewState": "AgIAADwAAAAAAAAAAAAwwGAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T20:09:10.522Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T20:09:10.522Z"
             },
             {
               "$type": "Document",
@@ -186,8 +180,7 @@
               "RelativeToolTip": "Pagamento.Tests\\Application\\Commands\\ProcessCheckoutCommandHandlerTests.cs",
               "ViewState": "AgIAAF8AAAAAAAAAAAAwwIMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T20:08:36.677Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T20:08:36.677Z"
             },
             {
               "$type": "Document",
@@ -199,8 +192,7 @@
               "RelativeToolTip": "Pagamento.Application\\Commands\\ConfirmPagamentoCommandHandler.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAHkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T20:02:36.067Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T20:02:36.067Z"
             },
             {
               "$type": "Document",
@@ -212,8 +204,7 @@
               "RelativeToolTip": "Pagamento.Tests\\Application\\Commands\\ConfirmPagamentoCommandHandlerTests.cs",
               "ViewState": "AgIAAC0AAAAAAAAAAAAwwN4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T20:01:05.036Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T20:01:05.036Z"
             },
             {
               "$type": "Document",
@@ -225,8 +216,7 @@
               "RelativeToolTip": "Pagamento.Api\\Filters\\ApiExceptionFilterAttribute.cs",
               "ViewState": "AgIAADAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T19:52:59.267Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T19:52:59.267Z"
             },
             {
               "$type": "Document",
@@ -238,8 +228,7 @@
               "RelativeToolTip": "Pagamento.Tests\\Api\\Filters\\ApiExceptionFilterAttributeTests.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T19:49:44.906Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T19:49:44.906Z"
             },
             {
               "$type": "Document",
@@ -251,8 +240,7 @@
               "RelativeToolTip": "Pagamento.Api\\Controllers\\PagamentoController.cs",
               "ViewState": "AgIAAKYAAAAAAAAAAAAUwLIAAABgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T19:45:47.283Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T19:45:47.283Z"
             },
             {
               "$type": "Document",
@@ -264,8 +252,7 @@
               "RelativeToolTip": "Pagamento.Tests\\Infrastructure\\Data\\RepositoryBaseTests.cs",
               "ViewState": "AgIAAKQAAAAAAAAAAAAUwNgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T19:40:00.441Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T19:40:00.441Z"
             }
           ]
         }
