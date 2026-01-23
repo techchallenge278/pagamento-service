@@ -31,7 +31,7 @@ Testes unitários com cobertura mínima de ≥80%
 ## Tecnologias
 - .NET 8
 - C#
-- Banco de Dados **sql server** (persistência do fluxo de pagamento)
+- Banco de Dados **sql server**
 - Integração com gateway de pagamento
 - GitHub Actions para CI/CD
 - Docker para containerização
