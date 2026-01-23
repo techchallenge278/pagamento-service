@@ -3,7 +3,21 @@
 ## Descrição
 O microsserviço **Pagamento** é responsável por **operacionalizar a cobrança dos pedidos**, garantindo a integração com o processador de pagamento e a atualização do status financeiro do pedido.
 
-Ele atua de forma independente, comunicando-se com os microsserviços **Pedido** e **Produção** por meio de eventos e/ou chamadas HTTP.
+Ele atua de forma independente, comunicando-se com os microsserviços **Pedido** e **Produção** por meio de eventos e/ou chamadas HTTP
+
+
+## Observações
+CI/CD configurado via GitHub Actions
+Branch main protegida  
+Commits apenas via Pull Request  
+Testes unitários com cobertura mínima de ≥80%  
+<img width="965" height="197" alt="image" src="https://github.com/user-attachments/assets/b34d7c0e-8784-4792-bcf4-bccb360bfc98" />
+
+
+
+
+
+
 
 ### Responsabilidades
 - Iniciar o processo de pagamento de um pedido
@@ -78,12 +92,5 @@ Atualiza o status do pedido após pagamento confirmado
  -  Awaiting
  -  Paid
  -  Cancelled
-
-Observações
-CI/CD configurado via GitHub Actions
-Branch main protegida  
-Commits apenas via Pull Request  
-Testes unitários com cobertura mínima de ≥80%  
-<img width="965" height="197" alt="image" src="https://github.com/user-attachments/assets/b34d7c0e-8784-4792-bcf4-bccb360bfc98" />
 
 
